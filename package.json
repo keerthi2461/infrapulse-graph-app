@@ -1,0 +1,33 @@
+{
+  "name": "infrapulse-graph-app",
+  "version": "1.0.0",
+  "description": "Cloud Infrastructure Blast Radius & Dependency Analyzer backed by CognoDB",
+  "type": "module",
+  "main": "server/index.js",
+  "scripts": {
+    "install:all": "npm install && cd server && npm install && cd ../client && npm install",
+    "build": "cd client && npm install && npm run build && cd ../server && npm install",
+    "seed": "node scripts/seed.js",
+    "server": "cd server && npm start",
+    "client": "cd client && npm run dev",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "start": "node server/index.js"
+  },
+  "keywords": [
+    "cognodb",
+    "neo4j",
+    "opencypher",
+    "graph-database",
+    "mern",
+    "react",
+    "express",
+    "cytoscape"
+  ],
+  "author": "Antigravity",
+  "license": "MIT",
+  "dependencies": {
+    "concurrently": "^8.2.2",
+    "dotenv": "^16.4.5",
+    "neo4j-driver": "^5.20.0"
+  }
+}

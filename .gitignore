@@ -1,0 +1,15 @@
+# Environment variables (contains CognoDB password)
+.env
+
+# Dependencies
+node_modules/
+server/node_modules/
+client/node_modules/
+
+# Production build outputs
+client/dist/
+
+# Logs & OS junk
+*.log
+.DS_Store
+Thumbs.db
